@@ -31,7 +31,9 @@
 
 ## Покупки
 
-Покупки проводит приложение Google Play. Платёжные данные обрабатывает Google, мы их не получаем. Busina узнаёт от Google Play только одно: чем кончилась покупка — совершена, не прошла или оплата ещё проходит. К покупкам применяется политика конфиденциальности Google: https://policies.google.com/privacy Часть Google Play, встроенная в приложение для оплаты, может отправлять Google свои служебные записи о том, как работает оплата; к ним применяется та же политика Google.
+Покупки проводит приложение Google Play. Платёжные данные обрабатывает Google, мы их не получаем. Busina узнаёт от Google Play только одно: что стало с покупкой: она совершена, не прошла или оплата ещё проходит. К покупкам применяется политика конфиденциальности Google: https://policies.google.com/privacy
+
+Часть Google Play, встроенная в приложение для оплаты, может отправлять Google свои служебные записи о том, как работает оплата; к ним применяется та же политика Google.
 
 ## Оценка в Google Play
 
@@ -86,7 +88,7 @@ You can turn the counters off in “App settings” → “Anonymous counters”
 
 You choose a photo yourself, through the system photo picker; the app has no access to the rest of your phone’s storage. The app finds the subject of a photo — a person, an animal or an object — on the phone, with its own built-in model. The cropped photo and the pattern are kept in the app’s storage on your phone. The marks for the beads you’ve placed and the history of your work — on which days, for how long and how many beads you laid out, and your goals — are kept in the pattern itself and go into its copy along with the photo, so whoever you send a copy to will see them too. “My beads” and the shop details you enter are also kept only on the phone; the shop details are printed on your pattern pages.
 
-PDF and PNG files, the shopping list and copies of patterns go only where you save, send or print them yourself: into a folder of your phone through the system’s save dialog, to another app through the system share sheet, or to the print service you choose in Android’s print dialog.
+PDF and PNG files, the shopping list and copies of patterns go only where you save, send or print them yourself: to a folder on your phone through the system’s save dialog, to another app through the system share sheet, or to the print service you choose in Android’s print dialog.
 
 ## Reminders
 
@@ -94,7 +96,9 @@ Reminders are scheduled by the phone itself: for them, the app sends nothing any
 
 ## Purchases
 
-Purchases are handled by the Google Play app. Google handles the payment details; we do not receive them. Busina learns only one thing from Google Play: how the purchase ended — it was made, it didn’t go through or the payment is still going through. Google’s privacy policy applies to purchases: https://policies.google.com/privacy The part of Google Play built into the app for payments may send Google its own service records about how payments work; the same Google privacy policy applies to them.
+Purchases are handled by the Google Play app. Google handles the payment details; we do not receive them. Busina learns only one thing from Google Play: what became of the purchase: it was made, it didn’t go through, or the payment is still going through. Google’s privacy policy applies to purchases: https://policies.google.com/privacy
+
+The part of Google Play built into the app for payments may send Google its own service records about how payments work; the same Google privacy policy applies to them.
 
 ## Rating on Google Play
 
@@ -106,11 +110,11 @@ The “Write to us” button prepares an email and hands it to your phone’s ma
 
 ## Android backup
 
-If Google backup is on in your phone, Android itself keeps a copy of the app’s data in your Google account; we have no access to it. The copy holds your patterns with their marks, your settings and “My beads”, and as many photos as fit into it. The trash and reminders are not copied. You can turn backup off in your phone’s settings.
+If Google backup is turned on on your phone, Android itself keeps a copy of the app’s data in your Google account; we have no access to it. The copy holds your patterns with their marks, your settings and “My beads”, and as many photos as fit into it. The trash and reminders are not copied. You can turn backup off in your phone’s settings.
 
 ## Keeping and deleting data
 
-Everything Busina keeps stays on your phone until you delete it. A deleted pattern stays in the trash for 30 days and is then removed on its own; you can remove it right away from the trash. Uninstalling the app deletes everything it kept from the phone. You can delete the Android backup in your Google account in Google’s backup settings. The records of the step counters are kept in our Google spreadsheet; they are anonymous and cannot be linked to you.
+Everything Busina keeps stays on your phone until you delete it. A deleted pattern stays in the trash for 30 days and is then removed on its own; you can remove it right away from the trash. Uninstalling the app deletes from the phone everything it kept. You can delete the Android backup in your Google account in Google’s backup settings. The records of the step counters are kept in our Google spreadsheet; they are anonymous and cannot be linked to you.
 
 ## Children
 
