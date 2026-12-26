@@ -17,11 +17,11 @@
 
 Сообщения принимает небольшая программа в нашем аккаунте Google (Google Apps Script), числа хранятся в Google-таблице. Передача зашифрована (HTTPS). К хранению у Google применяется политика конфиденциальности Google: https://policies.google.com/privacy
 
-Выключить счётчики можно в «Настройках приложения» → «Обезличенные счётчики»: тогда приложение ничего не отправляет, а ещё не отправленное стирается. Без сети сообщения ждут и уходят, когда сеть появится. Чтобы отправлять эти сообщения, у приложения есть разрешение на доступ в интернет; больше оно само ничего по сети не отправляет.
+Выключить счётчики можно в «Настройках приложения» → «Обезличенные счётчики»: тогда приложение ничего не отправляет, а ещё не отправленное стирается. Без сети сообщения ждут и уходят, когда сеть есть и вы снова открываете приложение, возвращаетесь в него или доходите до следующего шага. Чтобы отправлять эти сообщения, у приложения есть разрешение на доступ в интернет; больше оно само ничего по сети не отправляет.
 
 ## Фото и схемы
 
-Фото вы выбираете сами, в системном окне выбора фото; доступа ко всей памяти телефона у приложения нет. Главное на фото — человека, животное или предмет — находит встроенная в приложение модель, прямо на телефоне. Кадрированное фото и схема хранятся в памяти приложения на вашем телефоне. Отметки выложенных бусин и история работы — в какие дни, сколько времени и сколько бусин вы выкладывали, ваши цели — хранятся в самой схеме и попадают в её копию вместе с фото: кому вы отправите копию, тот увидит и их. «Мои бусины» и данные магазина, которые вы введёте, тоже хранятся только на телефоне; данные магазина печатаются на листах ваших схем.
+Фото вы выбираете сами, в системном окне выбора фото; доступа ко всей памяти телефона у приложения нет. Главное на фото — человека, животное или предмет — находит встроенная в приложение модель, прямо на телефоне. Кадрированное фото и схема хранятся в памяти приложения на вашем телефоне. Отметки выложенных бусин и история работы — в какие дни, сколько времени и сколько бусин вы выкладывали, ваши цели — хранятся в самой схеме и попадают в её копию вместе с фото: кому вы отправите копию, тот увидит и их. «Мои бусины» и данные магазина, которые вы введёте, тоже хранятся на телефоне; данные магазина печатаются на листах ваших схем.
 
 Файлы PDF и PNG, список покупок и копии схем попадают только туда, куда вы сами их сохраните, отправите или напечатаете: в папку телефона через системное окно «Сохранить», в другое приложение через системное окно «Поделиться» или в службу печати, которую вы выберете в окне печати Android.
 
@@ -31,7 +31,7 @@
 
 ## Покупки
 
-Покупки проводит приложение Google Play. Платёжные данные обрабатывает Google, мы их не получаем. Busina узнаёт от Google Play только одно: что стало с покупкой: она совершена, не прошла или оплата ещё проходит. К покупкам применяется политика конфиденциальности Google: https://policies.google.com/privacy
+Покупки проводит приложение Google Play. Платёжные данные обрабатывает Google, мы их не получаем. Busina узнаёт от Google Play цены одной схемы и безлимита и то, что стало с покупкой: она совершена, не прошла, оплата ещё проходит или вы закрыли окно Google Play без покупки. При восстановлении покупок Busina узнаёт ещё, что было куплено раньше в вашем аккаунте Google. К покупкам применяется политика конфиденциальности Google: https://policies.google.com/privacy
 
 Часть Google Play, встроенная в приложение для оплаты, может отправлять Google свои служебные записи о том, как работает оплата; к ним применяется та же политика Google.
 
@@ -45,7 +45,7 @@
 
 ## Резервная копия Android
 
-Если в телефоне включено резервное копирование Google, Android сам хранит копию данных приложения в вашем аккаунте Google; нам она недоступна. В копию идут схемы с отметками, настройки и «Мои бусины», а фото — сколько поместится в копию. Корзина и напоминания в копию не идут. Выключить копирование можно в настройках телефона.
+Если в телефоне включено резервное копирование Google, Android сам хранит копию данных приложения в вашем аккаунте Google; нам она недоступна. В копию идут схемы с отметками, данные магазина с логотипом, настройки и «Мои бусины», а фото — сколько поместится в копию. Корзина и напоминания в копию не идут. Выключить копирование можно в настройках телефона.
 
 ## Хранение и удаление
 
@@ -82,11 +82,11 @@ For each step the app sends one short message, once per install: the name of the
 
 The messages are received by a small program in our Google account (Google Apps Script), and the numbers are kept in a Google spreadsheet. The transfer is encrypted (HTTPS). Google’s privacy policy applies to the storage: https://policies.google.com/privacy
 
-You can turn the counters off in “App settings” → “Anonymous counters”: then the app sends nothing, and anything not yet sent is erased. Without a connection the messages wait and go out once the connection is back. To send these messages the app has permission to use the internet; the app itself sends nothing else over the network.
+You can turn the counters off in “App settings” → “Anonymous counters”: then the app sends nothing, and anything not yet sent is erased. Without a connection the messages wait and go out the next time you open the app, come back to it or reach another step while connected. To send these messages the app has permission to use the internet; the app itself sends nothing else over the network.
 
 ## Photos and patterns
 
-You choose a photo yourself, through the system photo picker; the app has no access to the rest of your phone’s storage. The app finds the subject of a photo — a person, an animal or an object — on the phone, with its own built-in model. The cropped photo and the pattern are kept in the app’s storage on your phone. The marks for the beads you’ve placed and the history of your work — on which days, for how long and how many beads you laid out, and your goals — are kept in the pattern itself and go into its copy along with the photo, so whoever you send a copy to will see them too. “My beads” and the shop details you enter are also kept only on the phone; the shop details are printed on your pattern pages.
+You choose a photo yourself, through the system photo picker; the app has no access to the rest of your phone’s storage. The app finds the subject of a photo — a person, an animal or an object — on the phone, with its own built-in model. The cropped photo and the pattern are kept in the app’s storage on your phone. The marks for the beads you’ve placed and the history of your work — on which days, for how long and how many beads you laid out, and your goals — are kept in the pattern itself and go into its copy along with the photo, so whoever you send a copy to will see them too. “My beads” and the shop details you enter are also kept on the phone; the shop details are printed on your pattern pages.
 
 PDF and PNG files, the shopping list and copies of patterns go only where you save, send or print them yourself: to a folder on your phone through the system’s save dialog, to another app through the system share sheet, or to the print service you choose in Android’s print dialog.
 
@@ -96,7 +96,7 @@ Reminders are scheduled by the phone itself: for them, the app sends nothing any
 
 ## Purchases
 
-Purchases are handled by the Google Play app. Google handles the payment details; we do not receive them. Busina learns only one thing from Google Play: what became of the purchase: it was made, it didn’t go through, or the payment is still going through. Google’s privacy policy applies to purchases: https://policies.google.com/privacy
+Purchases are handled by the Google Play app. Google handles the payment details; we do not receive them. From Google Play, Busina learns the prices of one pattern and of unlimited patterns, and what became of the purchase: it was made, it didn’t go through, the payment is still going through, or you closed the Google Play window without buying. When purchases are restored, Busina also learns what was bought before with your Google account. Google’s privacy policy applies to purchases: https://policies.google.com/privacy
 
 The part of Google Play built into the app for payments may send Google its own service records about how payments work; the same Google privacy policy applies to them.
 
@@ -110,7 +110,7 @@ The “Write to us” button prepares an email and hands it to your phone’s ma
 
 ## Android backup
 
-If Google backup is turned on on your phone, Android itself keeps a copy of the app’s data in your Google account; we have no access to it. The copy holds your patterns with their marks, your settings and “My beads”, and as many photos as fit into it. The trash and reminders are not copied. You can turn backup off in your phone’s settings.
+If Google backup is turned on on your phone, Android itself keeps a copy of the app’s data in your Google account; we have no access to it. The copy holds your patterns with their marks, the shop details with the logo, your settings and “My beads”, and as many photos as fit into it. The trash and reminders are not copied. You can turn backup off in your phone’s settings.
 
 ## Keeping and deleting data
 
