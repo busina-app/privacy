@@ -7,7 +7,7 @@
 
 ## Что мы собираем
 
-Почти ничего. В приложении нет аккаунтов, регистрации, рекламы и отчётов о сбоях. Серверов для ваших фото и схем у нас нет: они остаются на телефоне, пока вы сами их не отправите. Само приложение отправляет только одно — обезличенные счётчики шагов, о них следующий раздел. От вас лично мы можем получить только письмо, если вы сами решите нам написать.
+Почти ничего. В приложении нет аккаунтов, регистрации, рекламы и отчётов о сбоях. Серверов для ваших фото и схем у нас нет: они остаются на телефоне, пока вы сами их не отправите; кроме того, их копию может хранить сам Android — раздел «Резервная копия Android». Само приложение отправляет только одно — обезличенные счётчики шагов, о них следующий раздел. От вас лично мы можем получить только письмо, если вы сами решите нам написать.
 
 ## Счётчики шагов
 
@@ -72,7 +72,7 @@ Busina makes fuse bead patterns from your photos and helps you lay out the beads
 
 ## What we collect
 
-Almost nothing. Busina has no accounts, sign-up, ads or crash reports. We have no servers for your photos and patterns: they stay on your phone unless you send them yourself. By itself the app sends one thing only: anonymous step counters, described in the next section. From you personally we may receive only an email, if you choose to write to us.
+Almost nothing. Busina has no accounts, sign-up, ads or crash reports. We have no servers for your photos and patterns: they stay on your phone unless you send them yourself; besides, Android itself may keep a copy of them — see “Android backup”. By itself the app sends one thing only: anonymous step counters, described in the next section. From you personally we may receive only an email, if you choose to write to us.
 
 ## Step counters
 
