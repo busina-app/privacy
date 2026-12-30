@@ -1,7 +1,7 @@
 <!-- ru -->
 # Политика конфиденциальности приложения Busina
 
-Действует с 26 декабря 2026 года.
+Действует с 30 декабря 2026 года.
 
 Приложение Busina делает схемы для термомозаики из ваших фото и помогает выкладывать по ним бусины. Его выпускает ИП Максим Хорошилов (Maksim Khoroshilov, IE), Армения. Всё считается на вашем телефоне. Коротко: само приложение не собирает ничего, по чему вас можно узнать.
 
@@ -13,7 +13,7 @@
 
 Чтобы понять, где людям трудно, мы считаем, сколько человек доходит до каждого шага: первый запуск, фото выбрано, схема готова, схема сделана меньше или больше, открыт экран «Оплата схем» — от схемы или из «Моих схем», нажата «Купить одну схему» или «Купить безлимит», окно Google Play закрыто без покупки, покупка не прошла, оплата ещё проходит, куплена одна схема или безлимит, открыт экран «Сохранить схему», урок открыт, урок пройден, открыт образец, открыт пример, изменена фирма бусин, открыт список всех фирм, показана картинка собранной работы, показан лист PDF, картинка собранной работы отправлена или сохранена, показана карточка о вашей схеме, нажата на ней «Открыть схему».
 
-О каждом шаге приложение отправляет одно короткое сообщение, один раз за установку: название шага, версия Busina, язык и регион телефона и отметка, впервые ли установлено приложение или восстановлено из копии Android. В сообщении нет ни имени, ни адреса, ни номера телефона, ни кода, по которому можно узнать телефон или установку, ни фото, ни схем, ни их названий. Узнать вас по этим сообщениям нельзя — поэтому и удалить «ваши» записи отдельно невозможно: их не отличить от чужих.
+Об этих шагах приложение отправляет короткие сообщения. Сообщение о том, что куплена одна схема или безлимит, уходит при каждой такой покупке. Сообщение о любом другом шаге — один раз за установку. В каждом сообщении — название шага, версия Busina, язык и регион телефона и отметка, впервые ли установлено приложение или восстановлено из копии Android. Если приложение отправляет сообщение ещё раз, потому что в первый раз оно могло не дойти, в такое сообщение добавляется отметка «отправлено повторно». В сообщении нет ни имени, ни адреса, ни номера телефона, ни кода, по которому можно узнать телефон или установку, ни фото, ни схем, ни их названий. Узнать вас по этим сообщениям нельзя — поэтому и удалить «ваши» записи отдельно невозможно: их не отличить от чужих.
 
 Сообщения принимает небольшая программа в нашем аккаунте Google (Google Apps Script), числа хранятся в Google-таблице. Передача зашифрована (HTTPS). К хранению у Google применяется политика конфиденциальности Google: https://policies.google.com/privacy
 
@@ -66,7 +66,7 @@
 <!-- en -->
 # Busina Privacy Policy
 
-Effective December 26, 2026.
+Effective December 30, 2026.
 
 Busina makes fuse bead patterns from your photos and helps you lay out the beads from them. It is published by Maksim Khoroshilov, IE, Armenia. Everything is worked out on your phone. In short, the app itself collects nothing that could tell who you are.
 
@@ -78,7 +78,7 @@ Almost nothing. Busina has no accounts, sign-up, ads or crash reports. We have n
 
 To see which steps people find hard, we count how many people reach each step: first launch, photo chosen, pattern ready, pattern made smaller or larger, the “Pay for patterns” screen opened — from a pattern or from “My patterns”, “Buy one pattern” or “Buy unlimited” tapped, the Google Play window closed without buying, the purchase didn’t go through, the payment still going through, one pattern or unlimited patterns bought, the “Save the pattern” screen opened, the lesson opened, the lesson finished, the sample opened, an example opened, the bead brand changed, the list of all brands opened, the picture of the assembled piece shown, the PDF page shown, the picture of the assembled piece sent or saved, the card about your pattern shown, and “Open the pattern” tapped on it.
 
-For each step the app sends one short message, once per install: the name of the step, the Busina version, the phone’s language and region, and a mark of whether the app was newly installed or restored from the Android backup. The message holds no name, address or phone number, no code that could identify the phone or the install, and no photos, patterns or their names. These messages cannot tell who you are, so “your” records cannot be deleted separately either: there is no telling them from anyone else’s.
+The app sends short messages about these steps. For a purchase of one pattern or of unlimited patterns, it sends a message every time such a purchase is made. For any other step, it sends a message once per install. Each message holds the name of the step, the Busina version, the phone’s language and region, and a mark of whether the app was newly installed or restored from the Android backup. When the app sends a message again because it may not have arrived the first time, it adds a “sent again” mark to that message. The message holds no name, address or phone number, no code that could identify the phone or the install, and no photos, patterns or their names. These messages cannot tell who you are, so “your” records cannot be deleted separately either: there is no telling them from anyone else’s.
 
 The messages are received by a small program in our Google account (Google Apps Script), and the numbers are kept in a Google spreadsheet. The transfer is encrypted (HTTPS). Google’s privacy policy applies to the storage: https://policies.google.com/privacy
 
